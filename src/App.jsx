@@ -154,7 +154,7 @@ function dayDiff(a, b) {
 }
 function isTripActiveToday(trip) {
   const t = new Date();
-  return dayDiff(parseDate(trip.startDate), t) <= 0 && dayDiff(t, parseDate(trip.endDate)) >= 0;
+  return dayDiff(parseDate(trip.startDate), t) >= 0 && dayDiff(t, parseDate(trip.endDate)) >= 0;
 }
 function mapsUrl(place) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place)}`;
