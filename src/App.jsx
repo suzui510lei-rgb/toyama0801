@@ -797,7 +797,7 @@ export default function TripPlannerApp() {
         }
         setLoaded(true);
       },
-      () => { setSaveError(true); setLoaded(true); }
+      (err) => { console.error("Firestoreエラー:", err); setSaveError(true); setLoaded(true); }
     );
     return () => unsub();
   }, []);
