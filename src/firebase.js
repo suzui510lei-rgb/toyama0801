@@ -3,12 +3,12 @@ import { getFirestore } from "firebase/firestore";
 
 // ▼▼▼ ここに、Firebaseコンソールでコピーした firebaseConfig の中身を貼り付けてください ▼▼▼
 const firebaseConfig = {
-  apiKey: "ここに貼り付け",
-  authDomain: "ここに貼り付け",
-  projectId: "ここに貼り付け",
-  storageBucket: "ここに貼り付け",
-  messagingSenderId: "ここに貼り付け",
-  appId: "ここに貼り付け",
+  apiKey: "AIzaSyCQ06FtqbQXmbW4GVMODRDCr8pvHXgEzKs",
+  authDomain: "toyama0801-221f6.firebaseapp.com",
+  projectId: "toyama0801-221f6",
+  storageBucket: "toyama0801-221f6.firebasestorage.app",
+  messagingSenderId: "678897930090",
+  appId: "1:678897930090:web:9d7ee8908a17b4ff39df13",
 };
 // ▲▲▲ ここまで ▲▲▲
 
